@@ -1,5 +1,5 @@
 {
-  "updated": "2026-09-21",
+  "updated": "2026-12-02",
   "note": "Canonical shared catalog for Workix MCP. Copy to local telegram-channels.json (gitignored) for personal overrides. PRs: edit THIS file — see TELEGRAM-CHANNELS.md / CONTRIBUTING.md. Do not commit private invites or personal lists. Login: TELEGRAM.md.",
   "channels": [
     {
@@ -2519,6 +2519,102 @@
       "note": "Импортирован из Dream Offer; проверен t.me/s/ 2026-09-21 — активен (последний пост 2026-09-18; ~1 вак. в выдаче DO)",
       "verified_at": "2026-09-21",
       "last_post": "2026-09-18"
+    },
+    {
+      "id": "startupschoolsk",
+      "title": "Школа Стартапов Skolkovo чат",
+      "url": "https://t.me/startupschoolsk",
+      "kind": "startups",
+      "roles": "founders / startup teams (Skolkovo)",
+      "priority": "medium",
+      "lang": "ru",
+      "note": "Чат Школы стартапов Сколково: нетворкинг, продуктовые вопросы, найм в команды. Проверен 2026-12-02 — активен (последнее сообщение 2026-12-02 08:49 UTC).",
+      "verified_at": "2026-12-02",
+      "last_post": "2026-12-02"
+    },
+    {
+      "id": "nodejs_jobs",
+      "title": "Node.js Jobs. Stop the war!",
+      "url": "https://t.me/nodejs_jobs",
+      "kind": "jobs_feed",
+      "roles": "Node.js / backend JS",
+      "priority": "high",
+      "lang": "ru",
+      "note": "Лента вакансий по Node.js/бэкенду. Очень активен. Проверен 2026-12-02 (последнее сообщение 2026-12-02 09:29 UTC).",
+      "verified_at": "2026-12-02",
+      "last_post": "2026-12-02"
+    },
+    {
+      "id": "omdb_dev",
+      "title": "Developer Community | Open Movie Database",
+      "url": "https://t.me/omdb_dev",
+      "kind": "community",
+      "roles": "разработчики (RU; вайб-кодинг, пет-проекты)",
+      "priority": "low",
+      "lang": "ru",
+      "note": "Живой dev-чат (OMDb): болталка разработчиков, изредка заказы/подработки, много офтопа. Проверен 2026-12-02 — активен (последнее сообщение 2026-12-02 08:49 UTC).",
+      "verified_at": "2026-12-02",
+      "last_post": "2026-12-02"
+    },
+    {
+      "id": "Startech_networking",
+      "title": "Startech Сообщество",
+      "url": "https://t.me/Startech_networking",
+      "kind": "community",
+      "roles": "founders / B2B / sales / networking",
+      "priority": "medium",
+      "lang": "ru",
+      "note": "Предпринимательский нетворкинг-чат (B2B, продажи, поиск услуг/исполнителей и лидов). Проверен 2026-12-02 — активен (последнее сообщение 2026-12-02 08:20 UTC).",
+      "verified_at": "2026-12-02",
+      "last_post": "2026-12-02"
+    },
+    {
+      "id": "tondev",
+      "title": "TON Dev Chat (РУ)",
+      "url": "https://t.me/tondev",
+      "kind": "community",
+      "roles": "TON / Web3 разработчики",
+      "priority": "medium",
+      "lang": "ru",
+      "note": "Русскоязычный dev-чат по TON: web3-разработка, заказы и сотрудничество. Проверен 2026-12-02 — активен (последнее сообщение 2026-12-02 06:29 UTC).",
+      "verified_at": "2026-12-02",
+      "last_post": "2026-12-02"
+    },
+    {
+      "id": "ProductHuntMafiaBoost",
+      "title": "🦄 Product Hunt Mafia",
+      "url": "https://t.me/ProductHuntMafiaBoost",
+      "kind": "startups",
+      "roles": "founders / makers / growth",
+      "priority": "low",
+      "lang": "en",
+      "note": "Международное сообщество для запусков на Product Hunt (апвоуты, фидбэк, взаимопомощь). Не лента вакансий; изредка MCP/тулы и найм. Проверен 2026-12-02 — умеренная активность (последнее сообщение 2026-12-01 21:34 UTC).",
+      "verified_at": "2026-12-02",
+      "last_post": "2026-12-01"
+    },
+    {
+      "id": "xyz_podcast",
+      "title": "XYZ Chat",
+      "url": "https://t.me/xyz_podcast",
+      "kind": "community",
+      "roles": "аудитория подкаста XYZ (широкая)",
+      "priority": "low",
+      "lang": "ru",
+      "note": "Чат подкаста XYZ (tech-контент): активный, но это контент-сообщество, не лента вакансий; изредка полезные контакты. Проверен 2026-12-02 (последнее сообщение 2026-12-02 07:49 UTC).",
+      "verified_at": "2026-12-02",
+      "last_post": "2026-12-02"
+    },
+    {
+      "id": "kinodelny",
+      "title": "Кинодельня",
+      "url": "https://t.me/kinodelny",
+      "kind": "community",
+      "roles": "видео / кино / монтаж (не профиль Workix)",
+      "priority": "low",
+      "lang": "ru",
+      "note": "Околокиношный чат-болталка. Для поиска IT/фриланс-заказов малополезен. Проверен 2026-12-02 — активен, но низкий трафик (последнее сообщение 2026-12-02 08:01 UTC, авто-дайджест).",
+      "verified_at": "2026-12-02",
+      "last_post": "2026-12-02"
     }
   ],
   "removed_dead": [
