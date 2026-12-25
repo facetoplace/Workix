@@ -1,5 +1,5 @@
 {
-  "updated": "2026-08-25",
+  "updated": "2026-12-25",
   "baseUrl": "https://workix.co",
   "modules": [
     {
@@ -583,6 +583,31 @@
       "envKeys": [
         "PYTHON_BIN",
         "JOBSPY_LINKEDIN_DESCRIPTIONS"
+      ],
+      "minCore": "0.3.0"
+    },
+    {
+      "id": "the_jobs_api",
+      "version": "1.0.0",
+      "platforms": [
+        "the_jobs_api"
+      ],
+      "sha256": "def19f3e4a8c1349b020ec6d65a13830f7230df22f5ebc2405fa80f19fbbde24",
+      "url": "/mcp/adapters/the_jobs_api-1.0.0.tgz",
+      "envKeys": [
+        "THEJOBSAPI_KEY",
+        "THEJOBSAPI_COUNTRY",
+        "THEJOBSAPI_STATE",
+        "THEJOBSAPI_PROVINCE",
+        "THEJOBSAPI_REGION",
+        "THEJOBSAPI_CITY",
+        "THEJOBSAPI_SOURCE",
+        "THEJOBSAPI_EMPLOYMENT_TYPE",
+        "THEJOBSAPI_REMOTE_ONLY",
+        "THEJOBSAPI_HAS_SALARY",
+        "THEJOBSAPI_WINDOW",
+        "THEJOBSAPI_LIMIT",
+        "THEJOBSAPI_IN_DIGEST"
       ],
       "minCore": "0.3.0"
     }

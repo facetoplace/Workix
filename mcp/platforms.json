@@ -501,6 +501,41 @@
       "note": "39 источников в одной схеме: LinkedIn · Indeed · Y Combinator · Greenhouse · Lever · Ashby · SmartRecruiters · Workday · Workable · Paylocity. Замена jobspy-мосту: без Python и без 403 с датацентра. POST api.jobspipe.dev/v1/jobs/search + Bearer (JOBS_PIPE_KEY или JOBSPIPE_API_KEY). СЧЁТЧИК: 1 кредит = 1 отданная вакансия, free tier 1000/мес — поэтому в дайджест сам не лезет, нужен platforms:[jobspipe] или JOBSPIPE_IN_DIGEST=1; локальный ledger в data/jobspipe-usage.json. Ключевой MCP mcp.jobspipe.dev/mcp поиск проксирует (демо jobspipe.dev/mcp — нет), плюс detect_company_tech_stack без REST → workix_company_tech_stack. Запись невозможна: /v1/jobs и /v1/jobs/ingest → 404."
     },
     {
+      "id": "the_jobs_api",
+      "name": "The Jobs API",
+      "tier": "v2",
+      "kind": "job_board",
+      "region": "US, CA, GB, AU, DE",
+      "audience": "company",
+      "access": "official_api",
+      "apply": "browser",
+      "status": "key",
+      "module": "the_jobs_api",
+      "url": "https://thejobsapi.com/",
+      "refs": [
+        "https://thejobsapi.com/docs/jobs",
+        "https://thejobsapi.com/pricing"
+      ],
+      "note": "Paid, key-required official API. Every request needs THEJOBSAPI_KEY; continuing after the provider's free trial requires a paid plan. Workix caps each search at 25 results and 5 API requests. Explicit opt-in only: platforms:[\"the_jobs_api\"] or THEJOBSAPI_IN_DIGEST=1; never included in an unqualified digest.",
+      "openness": {
+        "k": 1,
+        "c": 4,
+        "pct": 44,
+        "band": "semi"
+      },
+      "popularity": {
+        "tranco": null,
+        "domain": "thejobsapi.com",
+        "asof": null
+      },
+      "publish": {
+        "w": 0,
+        "g": 0,
+        "pct": 0,
+        "band": "closed"
+      }
+    },
+    {
       "id": "usajobs",
       "name": "USAJOBS",
       "tier": "v2",
