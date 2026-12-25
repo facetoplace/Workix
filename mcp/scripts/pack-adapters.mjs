@@ -52,6 +52,7 @@ const MODULES = [
   "dice",
   "workopia",
   "jobspipe",
+  "the_jobs_api",
   "usajobs",
   "superjob",
   "careerjet",

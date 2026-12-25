@@ -710,6 +710,14 @@ payments, with confidence scores). It runs on their MCP endpoint, has no REST ro
 JobsPipe is read-only: `/v1/jobs`, `/v1/jobs/ingest` → 404. It indexes other people's boards
 and does not accept postings.
 
+#### The Jobs API
+
+[The Jobs API](https://thejobsapi.com/) is another paid, key-required source. Set
+`THEJOBSAPI_KEY` from your account, then explicitly request `platforms: ["the_jobs_api"]`
+or set `THEJOBSAPI_IN_DIGEST=1` to include it in every `include_jobs` digest. It is never
+called by a bare digest. Each search is capped at 25 results and five API requests; results
+retain the original employer posting link. Optional filters are available in `.env.example`.
+
 #### When a board returns nothing
 
 Boards block aggressively and JobSpy reports failures by logging and returning an empty

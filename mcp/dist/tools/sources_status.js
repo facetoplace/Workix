@@ -26,6 +26,11 @@ const KEYED_BOARDS = [
         signup: "https://jobspipe.dev/agent",
     },
     {
+        platform: "the_jobs_api",
+        env: ["THEJOBSAPI_KEY"],
+        signup: "https://thejobsapi.com/dashboard/keys",
+    },
+    {
         platform: "usajobs",
         env: ["USAJOBS_API_KEY", "USAJOBS_EMAIL"],
         signup: "https://developer.usajobs.gov/apirequest/",

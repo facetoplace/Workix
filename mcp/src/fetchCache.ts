@@ -19,6 +19,7 @@ const DEFAULT_TTL_MIN = 12;
 const TTL_MINUTES: Record<string, number> = {
   // Metered: one credit per row returned, so hold results far longer.
   jobspipe: 360,
+  the_jobs_api: 360,
   // Paid/keyed APIs with monthly call quotas.
   adzuna: 60,
   careerjet: 60,
